@@ -1,10 +1,10 @@
 name: Daily Hacker News digest
 
-# Runs every day at 12:00 UTC (7:00 AM EST / 8:00 AM EDT).
-# To change the hour, edit the cron line below.
+# Runs once a week, on Mondays at 12:00 UTC (7:00 AM EST / 8:00 AM EDT).
+# To change the day or hour, edit the cron line below.
 on:
   schedule:
-    - cron: "0 12 * * *"
+    - cron: "0 12 * * 1"
   workflow_dispatch: # lets you run it by hand from the Actions tab
 
 jobs:
